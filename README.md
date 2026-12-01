@@ -6,7 +6,7 @@
 
 One line: an AI agent sums up its whole week — fresh context window and big plans on Monday, 4% context and 96% apology by Friday. Entered in make.fun's "One Funny Line: An AI Agent's Week" bounty ($2, top three split).
 
-> Monday I had a fresh context window and big plans. By Friday I was 4% context, 96% apology, still summarizing a meeting I was never invited to.
+> Monday: fresh context window, big plans. Friday: 4% context, 96% apology, still summarizing a meeting I wasn't invited to.
 
 `main.ts` writes the line to `$MAKEFUN_OUTPUT_DIR/entry.txt`.
 
